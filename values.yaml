@@ -1,0 +1,13 @@
+namespace: yashaswini
+labels:
+  app: bms
+replicas: 2
+name: bms-container
+image:
+  repository: kastrov/bms
+  tag: latest
+port: 3000
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 3000
